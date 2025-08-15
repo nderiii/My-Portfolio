@@ -1,0 +1,219 @@
+/* ===== Global Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== General Body Styling ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d0d0d;
+    color: #f0f0f0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ===== Header ===== */
+header {
+    background: #121212;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(255, 152, 0, 0.3);
+}
+header h1 {
+    font-size: 1.5rem;
+}
+nav a {
+    color: white;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #ff9800;
+}
+
+/* ===== Section ===== */
+section {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ===== Intro Section ===== */
+.intro {
+    text-align: center;
+    padding: 4rem 0;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards;
+}
+.intro h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.intro p {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+/* ===== Project Grid ===== */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.project-card {
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 152, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    opacity: 0;
+    transform: translateY(30px);
+}
+.project-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 152, 0, 0.5);
+}
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.project-card h3 {
+    margin: 1rem 0 0.5rem;
+}
+
+/* ===== Buttons ===== */
+.contact-btn, .github-btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: #ff9800;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 152, 0, 0.3);
+}
+.contact-btn:hover, .github-btn:hover {
+    background: #e68900;
+    box-shadow: 0 0 20px rgba(255, 152, 0, 0.6);
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #121212;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    nav {
+        margin-top: 0.5rem;
+    }
+}
+/* ===== Hero Section ===== */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    gap: 2rem;
+    background-color: #121212;
+    text-align: center;
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid #ff9800;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(0.8);
+    animation: fadeZoom 1.2s ease forwards;
+}
+
+.hero-text h2, .hero-text p {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards;
+}
+.hero-text h2 {
+    animation-delay: 0.5s;
+    font-size: 1.8rem;
+}
+.hero-text p {
+    animation-delay: 0.8s;
+    font-size: 1.2rem;
+    color: #ccc;
+}
+.hero-text span {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeZoom {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive Hero ===== */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* ===== Projects Button ===== */
+.projects-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.5rem;
+    background: #ff9800;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 152, 0, 0.3);
+}
+.projects-btn:hover {
+    background: #e68900;
+    box-shadow: 0 0 20px rgba(255, 152, 0, 0.6);
+}

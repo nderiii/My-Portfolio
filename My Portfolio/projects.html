@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Joel Nderi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Fade-in project cards on scroll
+        document.addEventListener("DOMContentLoaded", () => {
+            const cards = document.querySelectorAll(".project-card");
+            const reveal = () => {
+                cards.forEach(card => {
+                    const rect = card.getBoundingClientRect();
+                    if (rect.top < window.innerHeight - 100) {
+                        card.style.animation = "fadeUp 1s forwards";
+                    }
+                });
+            };
+            window.addEventListener("scroll", reveal);
+            reveal();
+        });
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Joel Nderi</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="projects">
+    <h2 style="text-align:center;">My Projects</h2>
+    <div class="projects">
+
+        <div class="project-card">
+            <img src="https://via.placeholder.com/300x200" alt="Project 1">
+            <h3><a href ="https://github.com/nderiii/livestock-managment-system">Livestock Management System</a></h3>
+            <p>A Java Swing + MySQL application for managing livestock inventory, staff, and diseases.</p>
+        </div> <!-- Closed properly -->
+
+        <div class="project-card">
+            <img src="https://via.placeholder.com/300x200" alt="Project 2">
+            <h3>Personal Portfolio</h3>
+            <p>This website you're looking at right now! Built with HTML, CSS, and JS.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="https://via.placeholder.com/300x200" alt="Project 3">
+            <h3><a href="https://github.com/nderiii/ILM-Academy-site">ILM School Website</a></h3>
+            <p>This site is currently being built for a school known as ILM Academy in Lavington. I used HTML, TailwindCSS, and JS.</p>
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top: 2rem;">
+        <a href="https://github.com/nderiii?tab=repositories" target="_blank" class="github-btn">
+            More Projects on GitHub
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Joel Nderi | Built with ❤️ and code</p>
+</footer>
+
+</body>
+</html>
+
